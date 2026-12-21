@@ -67,6 +67,14 @@ h2{font-size:clamp(40px,5.6vw,72px)}
 .mod h3{font-family:Anton,Impact,sans-serif;font-size:34px;text-transform:uppercase;line-height:1}
 .mod ul{list-style:none;display:grid;gap:8px;font-size:14px;color:#3b3748}
 .mod li:before{content:"✓ ";color:var(--roxo);font-weight:800}
+.mod .valor{font-family:Anton,Impact,sans-serif;font-size:36px;color:var(--azul);line-height:1}
+.mod .valor small{font-family:Inter,sans-serif;font-size:12px;color:var(--mute);font-weight:600;display:block;margin-top:4px}
+.precos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.preco{background:#f6f4fb;border-radius:20px;padding:22px}
+.preco small{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--roxo)}
+.preco b{display:block;font-family:Anton,Impact,sans-serif;font-size:38px;line-height:1.05;margin:6px 0}
+.preco p{font-size:13px;color:#3b3748}
+@media(max-width:900px){.precos{grid-template-columns:1fr}}
 /* reels */
 .reels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
 .reels a{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/14;display:block}
@@ -91,7 +99,7 @@ h2{font-size:clamp(40px,5.6vw,72px)}
 <body>
 <nav class="top"><div class="wrap">
  <div class="marca">Insta360 <span>×</span> Vascon pelo mundo</div>
- <ul><li><a href="#match">Por que</a></li><li><a href="#formatos">Conteúdos</a></li><li><a href="#modelos">Formatos</a></li><li><a href="#contato">Contato</a></li></ul>
+ <ul><li><a href="#match">Por que</a></li><li><a href="#formatos">Conteúdos</a></li><li><a href="#modelos">Valores</a></li><li><a href="#contato">Contato</a></li></ul>
 </div></nav>
 
 <section class="hero"><div class="wrap grid">
@@ -138,14 +146,19 @@ h2{font-size:clamp(40px,5.6vw,72px)}
 </div></section>
 
 <section id="modelos"><div class="wrap">
- <div class="lbl">Formatos de parceria</div>
- <h2>Do jeito que fizer <span class="dest">sentido pra Insta360</span></h2>
- <div class="modelos">
-  <div class="mod"><div class="tag">UM DESTINO</div><h3>Uma série</h3><ul><li>Insta360 em um dos 4 intercâmbios</li><li>Conteúdos antes, durante e na volta</li><li>Cupom para a comunidade</li></ul></div>
-  <div class="mod dest2"><div class="tag">RECOMENDADO</div><h3>A temporada</h3><ul><li>Câmera oficial dos 4 destinos</li><li>A marca acompanha o Vascon de país em país</li><li>Direito de uso para anúncios</li></ul></div>
-  <div class="mod"><div class="tag">2027 INTEIRO</div><h3>Embaixador</h3><ul><li>Intercâmbios + conteúdo de rua no Rio</li><li>Presença contínua no ano</li><li>Formato e entregas montados juntos</li></ul></div>
+ <div class="lbl">Investimento</div>
+ <h2>Entregas <span class="dest">e valores</span></h2>
+ <div class="precos">
+  <div class="preco"><small>REELS / TIKTOK</small><b>US$ 3.900</b><p>Um vídeo no feed do Instagram + TikTok, com a câmera em uso real.</p></div>
+  <div class="preco"><small>COMBO DE STORIES</small><b>US$ 2.600</b><p>Sequência de 3 stories com link e cupom.</p></div>
+  <div class="preco"><small>DIREITO DE USO</small><b>+35%</b><p>Para a Insta360 impulsionar os vídeos como anúncio.</p></div>
  </div>
- <p class="fonte" style="margin-top:18px">Entregas, períodos e valores a combinar com a Insta360. A proposta com valores vai depois desta conversa.</p>
+ <div class="modelos">
+  <div class="mod"><div class="tag">UM PAÍS</div><h3>Uma série</h3><div class="valor">US$ 14.900<small>2 Reels + 3 combos de Stories</small></div><ul><li>Insta360 em um dos 4 destinos</li><li>Conteúdos antes, durante e na volta</li><li>Cupom para a comunidade</li></ul></div>
+  <div class="mod dest2"><div class="tag">RECOMENDADO</div><h3>O intercâmbio</h3><div class="valor">US$ 32.900<small>5 Reels + 6 combos · 3 meses, 4 países</small></div><ul><li>Câmera oficial do intercâmbio</li><li>Luna, X6 e Mic em uso real</li><li>Cupom para a comunidade</li></ul></div>
+  <div class="mod"><div class="tag">CARNAVAL + INTERCÂMBIO</div><h3>Fev a jun</h3><div class="valor">US$ 39.900<small>6 Reels + 8 combos de Stories</small></div><ul><li>Lançamento no Carnaval do Rio e de Salvador</li><li>Depois, o intercâmbio inteiro</li><li>A presença mais longa</li></ul></div>
+ </div>
+ <p class="fonte" style="margin-top:18px">Valores em dólar. Direito de uso para anúncios cobrado à parte (+35%). Produtos enviados ao Vascon antes da viagem; roteiro e datas combinados com a Insta360.</p>
 </div></section>
 
 <section id="reels"><div class="wrap">

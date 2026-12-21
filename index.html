@@ -82,6 +82,15 @@ h2{font-size:clamp(38px,5.4vw,70px)}
 .entregas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
 .entregas div{background:#f6f4fb;border-radius:18px;padding:18px;font-size:14px;color:#3b3748}
 .entregas b{display:block;font-size:16px;color:var(--txt);margin-bottom:4px}
+.precos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.preco{background:#f6f4fb;border-radius:20px;padding:22px}
+.preco small{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--roxo)}
+.preco b{display:block;font-family:Anton,Impact,sans-serif;font-size:40px;line-height:1.05;margin:6px 0}
+.preco p{font-size:13px;color:#3b3748}
+.mod .valor{font-family:Anton,Impact,sans-serif;font-size:38px;color:var(--azul);line-height:1}
+.mod .valor small{font-family:Inter,sans-serif;font-size:12px;color:var(--mute);font-weight:600;display:block;margin-top:4px}
+.cond{list-style:none;margin-top:18px;display:grid;gap:6px;font-size:13px;color:var(--mute)}
+.cond li:before{content:"• "}
 /* reels */
 .reels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
 .reels a{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/14;display:block}
@@ -100,7 +109,7 @@ h2{font-size:clamp(38px,5.4vw,70px)}
 <body>
 <nav class="top"><div class="wrap">
  <div class="marca">Insta360 <span>×</span> Vascon Around the World</div>
- <ul><li><a href="#story">Story</a></li><li><a href="#gear">Gear</a></li><li><a href="#journey">Journey</a></li><li><a href="#carnival">Carnival</a></li><li><a href="#formats">Formats</a></li></ul>
+ <ul><li><a href="#story">Story</a></li><li><a href="#gear">Gear</a></li><li><a href="#journey">Journey</a></li><li><a href="#carnival">Carnival</a></li><li><a href="#formats">Values</a></li></ul>
  <a class="lang" href="pt/">PT</a>
 </div></nav>
 
@@ -165,18 +174,23 @@ h2{font-size:clamp(38px,5.4vw,70px)}
 </div></section>
 
 <section id="formats"><div class="wrap">
- <div class="lbl">Partnership formats</div>
- <h2>Pick the <span class="dest">size of the trip</span></h2>
+ <div class="lbl">Investment</div>
+ <h2>Deliverables <span class="dest">&amp; values</span></h2>
+ <div class="precos">
+  <div class="preco"><small>REELS / TIKTOK</small><b>US$ 3,900</b><p>One feed video on Instagram + TikTok, with the gear in real use.</p></div>
+  <div class="preco"><small>STORIES COMBO</small><b>US$ 2,600</b><p>Sequence of 3 stories with link and discount code.</p></div>
+  <div class="preco"><small>USAGE RIGHTS</small><b>+35%</b><p>Right to boost the videos as Insta360 ads (Spark Ads / Partnership Ads).</p></div>
+ </div>
  <div class="modelos">
-  <div class="mod"><div class="tag">ONE COUNTRY</div><h3>One series</h3><ul><li>Insta360 in one of the 4 destinations</li><li>Content before, during and after</li><li>Discount code for the community</li></ul></div>
-  <div class="mod dest2"><div class="tag">RECOMMENDED</div><h3>The full exchange</h3><ul><li>Official camera of the 3 months, 4 countries</li><li>Luna, X6 and Mic in real use, week after week</li><li>Usage rights for ads</li></ul></div>
-  <div class="mod"><div class="tag">CARNIVAL + EXCHANGE</div><h3>Feb to June</h3><ul><li>Launch at Carnival in Rio and Salvador</li><li>Then the full exchange</li><li>Longest presence, strongest story</li></ul></div>
+  <div class="mod"><div class="tag">ONE COUNTRY</div><h3>One series</h3><div class="valor">US$ 14,900<small>2 Reels + 3 Stories combos</small></div><ul><li>Insta360 in one of the 4 destinations</li><li>Content before, during and after</li><li>Discount code for the community</li></ul></div>
+  <div class="mod dest2"><div class="tag">RECOMMENDED</div><h3>The full exchange</h3><div class="valor">US$ 32,900<small>5 Reels + 6 Stories combos · 3 months, 4 countries</small></div><ul><li>Official camera of the exchange</li><li>Luna, X6 and Mic in real use, week after week</li><li>Discount code for the community</li></ul></div>
+  <div class="mod"><div class="tag">CARNIVAL + EXCHANGE</div><h3>Feb to June</h3><div class="valor">US$ 39,900<small>6 Reels + 8 Stories combos</small></div><ul><li>Launch at Carnival in Rio and Salvador</li><li>Then the full exchange</li><li>Longest presence, strongest story</li></ul></div>
  </div>
- <div class="entregas">
-  <div><b>Reels / TikTok videos</b>Feed videos published on Instagram and TikTok, with the gear in use and the product mentioned naturally.</div>
-  <div><b>Stories combo</b>Sequences of 3 stories with link and discount code, from day-to-day moments on the trip.</div>
- </div>
- <p class="fonte" style="margin-top:14px">Values and the full list of deliverables are in the commercial proposal (PDF) sent with this page.</p>
+ <ul class="cond">
+  <li>Values in US dollars, per deliverable or package. Usage rights for ads are charged on top (+35%).</li>
+  <li>Products (Luna, X6 and Mic) shipped to Vascon before the trip.</li>
+  <li>Script and posting dates agreed with Insta360 before publishing.</li>
+ </ul>
 </div></section>
 
 <section id="reels"><div class="wrap">
