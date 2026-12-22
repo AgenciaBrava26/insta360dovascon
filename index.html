@@ -85,9 +85,9 @@ h2{font:700 clamp(36px,5vw,64px)/1 var(--d);letter-spacing:-.03em}h2 em{font-sty
 .g .ico{width:52px;height:52px;border-radius:50%;border:2px solid var(--y);display:grid;place-items:center;font:700 13px var(--d);color:var(--y);margin-bottom:auto}
 .g h3{font:700 24px/1.1 var(--d);margin-top:26px}.g p{font-size:14px;color:#bdbdbd;margin-top:8px}
 /* price */
-.price{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.price{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:14px}
 .p{border-radius:24px;padding:30px;background:var(--k2);border:1px solid var(--k3);display:flex;flex-direction:column}
-.p.y{background:var(--y);color:#000;border-color:var(--y)}.p.y .inc li{color:#111}.p.y .inc li:before{background:#000}
+.p.y{background:var(--y);color:#000;border-color:var(--y)}.p.y .val{font-size:clamp(40px,4.2vw,54px)}.p.y .inc li{color:#111}.p.y .inc li:before{background:#000}
 .p small{font:700 12px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;opacity:.75}
 .p h3{font:700 30px/1.05 var(--d);margin:10px 0 18px}
 .inc{list-style:none;display:grid;gap:9px;margin-bottom:26px}.inc li{font-size:15px;color:#d0d0d0;padding-left:20px;position:relative}
@@ -98,7 +98,7 @@ h2{font:700 clamp(36px,5vw,64px)/1 var(--d);letter-spacing:-.03em}h2 em{font-sty
 .contato .cta{display:flex;gap:12px;justify-content:center;margin-top:28px;flex-wrap:wrap}
 .links{margin-top:22px;font-size:14px;color:#aaa}.links a{color:#fff;border-bottom:1px solid #444}
 footer{border-top:1px solid #1a1a1a;padding:22px 0;font-size:12px;color:#777}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:980px){.menu{display:none}.head,.who,.price{grid-template-columns:1fr}.reels{grid-template-columns:1fr 1fr}.steps,.gear,.panel.on{grid-template-columns:1fr}.rec,.hud,.hud2{left:20px;right:auto}.hud{display:none}}
+@media(max-width:980px){.price{grid-template-columns:1fr!important}.menu{display:none}.head,.who,.price{grid-template-columns:1fr}.reels{grid-template-columns:1fr 1fr}.steps,.gear,.panel.on{grid-template-columns:1fr}.rec,.hud,.hud2{left:20px;right:auto}.hud{display:none}}
 </style>
 </head>
 <body>
@@ -220,8 +220,8 @@ footer{border-top:1px solid #1a1a1a;padding:22px 0;font-size:12px;color:#777}foo
 
 <section id="invest">
 <div class="wrap">
-<div class="head"><div><p class="eyebrow">Investment</p><h2>Two ways <em>to come along.</em></h2></div>
-<p class="lead">Choose Carnaval, the 2027 season, or both. Rates per project, in US dollars.</p></div>
+<div class="head"><div><p class="eyebrow">Investment</p><h2>Three ways <em>to come along.</em></h2></div>
+<p class="lead">Choose Carnaval, the 2027 season, or the full package for the best value. Rates in US dollars.</p></div>
 <div class="price">
 <div class="p">
 <small>Project 1</small><h3>Street Carnaval · Rio de Janeiro</h3>
@@ -232,7 +232,7 @@ footer{border-top:1px solid #1a1a1a;padding:22px 0;font-size:12px;color:#777}foo
 </ul>
 <div class="val">US$ 6,900<span>Carnaval project · February 2027</span></div>
 </div>
-<div class="p y">
+<div class="p">
 <small>Project 2</small><h3>Insta360 on the 2027 study-abroad season</h3>
 <ul class="inc">
 <li>4 Reels on Instagram with repost on TikTok (one per country)</li>
@@ -241,8 +241,17 @@ footer{border-top:1px solid #1a1a1a;padding:22px 0;font-size:12px;color:#777}foo
 </ul>
 <div class="val">US$ 13,900<span>Study-abroad season · 4 countries</span></div>
 </div>
+<div class="p y">
+<small>Full package · best value</small><h3>Rio Carnaval + 2027 season</h3>
+<ul class="inc">
+<li>5 Reels on Instagram with repost on TikTok (Carnaval + 1 per country)</li>
+<li>5 stories combos with link (3 stories each)</li>
+<li>Insta360 as the official camera from Carnaval to the end of the season</li>
+</ul>
+<div class="val">US$ 15,000<span>+ Insta360 equipment (Luna, X6 and Mic) · February to May 2027</span></div>
 </div>
-<p class="cond"><b style="color:#fff">The Insta360 equipment sent to Vascon counts as part of the payment, at its retail value in Brazil.</b> Rates for organic posting on Vascon's profiles. Image usage rights, paid ads and exclusivity are quoted separately. Equipment provided by the brand. Exact dates of the season to be confirmed. Proposal valid for 30 days.</p>
+</div>
+<p class="cond"><b style="color:#fff">In the single projects, the Insta360 equipment sent to Vascon counts as part of the payment, at its retail value in Brazil. In the full package, the equipment is added to the US$ 15,000.</b> Rates for organic posting on Vascon's profiles. Image usage rights, paid ads and exclusivity are quoted separately. Equipment provided by the brand. Exact dates of the season to be confirmed. Proposal valid for 30 days.</p>
 </div>
 </section>
 
